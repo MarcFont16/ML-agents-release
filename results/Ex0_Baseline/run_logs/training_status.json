@@ -1,0 +1,38 @@
+{
+    "Hallway": {
+        "checkpoints": [
+            {
+                "steps": 499946,
+                "file_path": "results\\Ex0_Baseline\\Hallway\\Hallway-499946.onnx",
+                "reward": 0.0,
+                "creation_time": 1777459530.412448,
+                "auxillary_file_paths": [
+                    "results\\Ex0_Baseline\\Hallway\\Hallway-499946.pt"
+                ]
+            },
+            {
+                "steps": 500010,
+                "file_path": "results\\Ex0_Baseline\\Hallway\\Hallway-500010.onnx",
+                "reward": 0.0,
+                "creation_time": 1777459530.521975,
+                "auxillary_file_paths": [
+                    "results\\Ex0_Baseline\\Hallway\\Hallway-500010.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500010,
+            "file_path": "results\\Ex0_Baseline\\Hallway.onnx",
+            "reward": 0.0,
+            "creation_time": 1777459530.521975,
+            "auxillary_file_paths": [
+                "results\\Ex0_Baseline\\Hallway\\Hallway-500010.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.13.1+cpu"
+    }
+}
